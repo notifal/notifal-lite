@@ -2,7 +2,7 @@
 
 namespace Notifal\Modules\OnPageNotification\Application\Traits;
 
-use Notifal\Shared\Utils\Helper;
+use Notifal\Modules\OnPageNotification\Application\Services\Settings\CustomConditionSanitizer;
 
 if (!defined('ABSPATH')) {
     exit;
@@ -224,45 +224,14 @@ trait SettingsServiceTrait
      * Sanitize custom JavaScript code
      *
      * @since 2.0.0
+     * @updated 3.0.4 Delegate to CustomConditionSanitizer, which keeps strings, `<` and `>` intact and only blocks precise patterns.
      * @param string $code Raw JavaScript code
      * @return string Sanitized JavaScript code
      */
     protected function sanitizeCustomJavaScript(string $code): string
     {
-        if (empty(trim($code))) {
-            return '';
-        }
-
-        // Basic sanitization - remove potentially dangerous content
-        $code = Helper::sanitizeInput($code, 'textarea');
-
-        // Remove comments and normalize whitespace
-        $code = preg_replace('/\/\*.*?\*\//s', '', $code);
-        $code = preg_replace('/\/\/.*$/m', '', $code);
-        $code = preg_replace('/\s+/', ' ', $code);
-        $code = trim($code);
-
-        // Basic validation - ensure it doesn't contain dangerous patterns
-        if (!empty($code)) {
-            // Block dangerous patterns instead of allowing only specific characters
-            $dangerous_patterns = [
-                '/<script[^>]*>.*?<\/script>/is',  // Script tags
-                '/javascript:/i',                   // javascript: protocol
-                '/on\w+\s*=/i',                     // Event handlers
-                '/eval\s*\(/i',                     // eval calls
-                '/Function\s*\(/i',                 // Function constructor
-                '/setTimeout\s*\(/i',               // setTimeout (can be dangerous)
-                '/setInterval\s*\(/i',              // setInterval (can be dangerous)
-            ];
-
-            foreach ($dangerous_patterns as $pattern) {
-                if (preg_match($pattern, $code)) {
-                    return '';
-                }
-            }
-        }
-
-        return $code;
+        // String aware normalization and precise blocked patterns live in one place.
+        return notifal_app(CustomConditionSanitizer::class)->sanitize($code);
     }
 
     /**

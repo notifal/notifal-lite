@@ -1,5 +1,10 @@
 == Changelog ==
 
+3.0.4 [2026-11-25]
+Fixed: Custom JavaScript conditions are no longer saved empty when they use the function keyword, comparison operators such as < and >, or a URL inside quotes.
+Improved: When a custom JavaScript condition contains blocked code, saving now shows a clear message that names it, instead of silently clearing the condition.
+Added: Template scripts can close their own notification with the notifal:close event, and the popup overlay is always removed. Noti uses it in generated scripts.
+
 3.0.3 [2026-11-16]
 Added: Noti now adds interactive scripts (gamification, pick-a-card, scratch reveal) to HTML Builder templates automatically once they pass automatic security checks, after you allow it once in the chat.
 Added: Each added script shows its status in the chat with View code, Remove script, Add it back, and a Stop adding scripts automatically option, and every change is a single undo step.

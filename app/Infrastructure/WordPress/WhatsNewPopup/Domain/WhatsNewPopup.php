@@ -10,6 +10,7 @@
  * @updated 3.0.1 Add 3.0.1 What's New for form import remapping and expanded AI use cases.
  * @updated 3.0.2 Add 3.0.2 What's New for HTML Builder AI form-removal edit fidelity.
  * @updated 3.0.3 Add automatic Noti script apply and layout check to the 3.0.3 What's New entry.
+ * @updated 3.0.4 Add 3.0.4 What's New for custom condition saving and template self-close, drop 3.0.0.
  * @author Hossein <hossein@notifal.com>
  */
 
@@ -149,7 +150,7 @@ class WhatsNewPopup
      */
     public function getCurrentVersion(): string
     {
-        return defined('NOTIFAL_VERSION') ? NOTIFAL_VERSION : '3.0.3';
+        return defined('NOTIFAL_VERSION') ? NOTIFAL_VERSION : '3.0.4';
     }
 
     /**
@@ -222,6 +223,13 @@ class WhatsNewPopup
     private function getAllVersionsConfig(): array
     {
         return [
+            '3.0.4' => [
+                'show_popup' => true,
+                'is_important' => false,
+                'title' => sprintf(__("What's New in %s", 'notifal'), '3.0.4'),
+                'content' => $this->getVersion304Content(),
+                'action_buttons' => [],
+            ],
             '3.0.3' => [
                 'show_popup' => true,
                 'is_important' => false,
@@ -241,13 +249,6 @@ class WhatsNewPopup
                 'is_important' => false,
                 'title' => sprintf(__("What's New in %s", 'notifal'), '3.0.1'),
                 'content' => $this->getVersion301Content(),
-                'action_buttons' => [],
-            ],
-            '3.0.0' => [
-                'show_popup' => true,
-                'is_important' => false,
-                'title' => sprintf(__("What's New in %s", 'notifal'), '3.0.0'),
-                'content' => $this->getVersion300Content(),
                 'action_buttons' => [],
             ],
         ];
@@ -294,6 +295,41 @@ class WhatsNewPopup
             'title' => $config['title'],
             'content' => $config['content'],
         ];
+    }
+
+    /**
+     * Get content for version 3.0.4
+     *
+     * @return string HTML content for version 3.0.4
+     * @since 3.0.4
+     */
+    private function getVersion304Content(): string
+    {
+        ob_start();
+        ?>
+        <div class="notifal-whatsnew-content">
+            <div class="notifal-whatsnew-section">
+                <h3><?php echo '✨ ' . esc_html(__("What's New in 3.0.4", 'notifal')); ?></h3>
+                <div class="notifal-whatsnew-features">
+                    <div class="notifal-feature-item">
+                        <span class="notifal-feature-icon">🧠</span>
+                        <div class="notifal-feature-content">
+                            <h4><?php esc_html_e('Custom conditions save exactly as you write them', 'notifal'); ?></h4>
+                            <p><?php esc_html_e('Custom JavaScript conditions that use functions, comparisons such as < and >, or a URL in quotes are now saved correctly. If a condition contains code that is not allowed, you see a clear message that names it instead of the condition being cleared without notice.', 'notifal'); ?></p>
+                        </div>
+                    </div>
+                    <div class="notifal-feature-item">
+                        <span class="notifal-feature-icon">🚪</span>
+                        <div class="notifal-feature-content">
+                            <h4><?php esc_html_e('Templates can close themselves cleanly', 'notifal'); ?></h4>
+                            <p><?php esc_html_e('Interactive templates can now close their own notification, for example when a visitor already played today, and the popup background is always removed. Noti uses this in the scripts it writes.', 'notifal'); ?></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <?php
+        return (string) ob_get_clean();
     }
 
     /**
@@ -421,6 +457,7 @@ class WhatsNewPopup
      * @return string HTML content for version 3.0.0
      * @since 3.0.0
      * @updated 3.0.0 Include Setup Wizard onboarding and site readiness in the 3.0.0 What's New entry.
+     * @deprecated 3.0.4 No longer listed, only the latest four releases are kept in the popup.
      */
     private function getVersion300Content(): string
     {

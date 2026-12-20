@@ -3,7 +3,7 @@ Contributors: notifal,hosseinalehabib
 Tags: popup, popup builder, woocommerce, marketing, AI
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 3.0.3
+Stable tag: 3.0.4
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -452,6 +452,11 @@ Notifal is designed to work with any properly coded WordPress theme. Whether you
 27. a Newsletter Sign-up Form Pop-up that was created with Notifal and you can import it to your website from our library.
 
 == Changelog ==
+3.0.4 [2026-11-25]
+Fixed: Custom JavaScript conditions are no longer saved empty when they use the function keyword, comparison operators such as < and >, or a URL inside quotes.
+Improved: When a custom JavaScript condition contains blocked code, saving now shows a clear message that names it, instead of silently clearing the condition.
+Added: Template scripts can close their own notification with the notifal:close event, and the popup overlay is always removed. Noti uses it in generated scripts.
+
 3.0.3 [2026-11-16]
 Added: Noti now adds interactive scripts (gamification, pick-a-card, scratch reveal) to HTML Builder templates automatically once they pass automatic security checks, after you allow it once in the chat.
 Added: Each added script shows its status in the chat with View code, Remove script, Add it back, and a Stop adding scripts automatically option, and every change is a single undo step.
@@ -471,29 +476,6 @@ Fixed: Orphan positive data-form-id placeholders are treated as unbound when no 
 Fixed: Duplicate template imports still recreate and reconnect portable forms instead of reusing stale Form ids.
 Improved: Success preview prefers the remapped template HTML so forms are not hidden by the missing-Form CPT guard on the authenticated preview route.
 Added: Collect Feedback, Events & Webinars, Announcements, and Gamification use cases in OnPage AI and Setup Wizard goal grids.
-
-3.0.0 [2026-08-05]
-Added: Setup Wizard with Noti onboarding, site analysis, industry-matched suggestion cards, Build my own path, account connection, and AI draft generation.
-Added: Domain analysis package preflight so Setup Wizard can reuse cached site analysis and skip unnecessary scrape or AI spend.
-Added: Setup Wizard site readiness checks for empty or sample sites, with clear messaging and Try again without consuming the monthly analysis package.
-Added: Forms module, a professional form builder inside Notifal notifications, with an HTML Builder form widget and a dedicated Forms admin menu.
-Added: Build any form with validation, multi-step flows, conditional fields, success messages, and redirect after submit.
-Added: Form submissions inbox with detail view and CSV export, plus admin and visitor email notifications on submit.
-Added: Built-in spam protection, optional Google reCAPTCHA or Cloudflare Turnstile, and the option to turn Forms off from Settings.
-Added: Mailchimp and webhook integrations so submissions can reach your email list or other tools.
-Added: HTML Builder widgets system with Structure and Widgets tabs, click-to-insert and drag-and-drop placement.
-Added: Core widgets for heading, paragraph, image, featured image, button, close button, list, countdown, divider, spacer, and form.
-Added: Structure panel drag and drop to reorder or nest elements, with clear insertion guides.
-Added: Delete and Backspace remove the selected Structure element (same as right-click Remove).
-Added: Action Button Content settings in HTML Builder (copy coupon, one-click add to cart, custom trigger, and more).
-Added: Spacer height and countdown layout controls in the Style panel, plus flex layout controls for containers.
-Improved: Style panel background and typography editing for containers and nested text.
-Improved: AI prompts guide better HTML structure for the HTML Builder widgets.
-Improved: Tag preview keeps your styling when dynamic content refreshes.
-Added: Hosted Notifal AI generation for OnPage notifications, HTML Builder templates, and Forms, with monthly plan allowance.
-Added: HTML Builder AI wizard to create a new template or edit the current one, including a before/after preview before applying edits.
-Improved: OnPage and HTML Builder AI modals use a guided step-by-step wizard powered by Notifal AI.
-Improved: Forms work smoothly with WP Armour when that plugin is installed and active.
 
 [See changelog for all versions.](https://notifal.com/changelog/)
 

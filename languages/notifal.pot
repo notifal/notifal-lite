@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Notifal\n"
 "Report-Msgid-Bugs-To: https://notifal.com\n"
-"POT-Creation-Date: 2026-11-24 19:48+0000\n"
+"POT-Creation-Date: 2026-11-25 14:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -250,11 +250,11 @@ msgstr ""
 msgid "AI generation output is not ready yet. Please try again."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:393
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:429
 msgid "AI lead-capture forms stay after import"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:577
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:614
 msgid "AI prompts for HTML Builder and Generate with AI now ask for the notifal-countdown structure when a timer is needed. Select the timer in the builder to set minutes, seconds, and what happens when it ends (keep 00:00, hide the timer, or close the notification). Notifal runs the countdown when the notification is shown."
 msgstr ""
 
@@ -322,11 +322,11 @@ msgstr ""
 msgid "Action Button"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:479
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:516
 msgid "Action buttons expose Content settings for Notifal action types. Spacer height, countdown layout, and flex Items controls make layout tweaks faster without editing HTML by hand."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:478
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:515
 msgid "Action buttons, spacer, countdown, and flex layout"
 msgstr ""
 
@@ -340,7 +340,7 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:437
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:474
 msgid "Activate and Noti analyzes your site, shows industry-matched suggestion cards, connects your account, and builds notification drafts. Domain package preflight reuses cached analysis when available."
 msgstr ""
 
@@ -671,7 +671,7 @@ msgstr ""
 msgid "Advanced User Interaction"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:271
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:310
 msgid "Advanced content source features require Notifal Pro."
 msgstr ""
 
@@ -695,11 +695,11 @@ msgstr ""
 msgid "After Delay"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:331
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:367
 msgid "After Noti builds a template, the builder checks that everything actually displays. If a part rendered with no size, such as invisible game cards, Noti fixes it automatically, and your normal reply is not slowed down."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:243
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:282
 #: app/Modules/OnPageNotification/Presentation/Admin/Views/Edit/partials/timing-settings.php:175
 msgid "After User Idle"
 msgstr ""
@@ -1053,7 +1053,7 @@ msgstr ""
 #: app/Modules/Campaign/Presentation/Admin/Controllers/Ajax/CampaignAjaxController.php:119
 #: app/Modules/Campaign/Presentation/Admin/Controllers/Ajax/CampaignAjaxController.php:139
 #: app/Modules/Campaign/Presentation/Admin/Controllers/Ajax/CampaignAjaxController.php:166
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:148
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:156
 #: app/Modules/OnPageNotification/Presentation/Admin/Controllers/Ajax/GetFilteredTemplatesController.php:135
 #: app/Modules/OnPageNotification/Presentation/Admin/Controllers/Ajax/GetTemplateContentController.php:85
 #: app/Modules/OnPageNotification/Presentation/Admin/Controllers/Ajax/LoadMoreTemplatesController.php:118
@@ -1529,7 +1529,7 @@ msgstr ""
 msgid "Background Size"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:472
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:509
 msgid "Background color now reads CSS shorthand and can replace gradients with a solid color. Typography works on text inside layout containers, and paragraphs with nested bold or merge-tag markup stay editable in Content."
 msgstr ""
 
@@ -1599,7 +1599,7 @@ msgstr ""
 msgid "Behavior Settings"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:256
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:295
 msgid "Behavior feature \"%s\" requires Notifal Pro."
 msgstr ""
 
@@ -1771,7 +1771,7 @@ msgstr ""
 msgid "Build lead capture forms, manage submissions, and connect email notifications."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:486
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:523
 msgid "Build multi-step lead forms in the HTML Builder with data attributes, captcha, honeypot, submissions inbox, CSV export, and webhook / Mailchimp integrations. Secrets stay in Settings and Form CPT meta, never in template HTML."
 msgstr ""
 
@@ -2232,7 +2232,7 @@ msgstr ""
 msgid "Choose the type of rule based on your target. Pages, Posts, and Products are convenience options that automatically switch to Post Type and configure the appropriate settings. Post Type allows you to select from all available post types. Pro features require Notifal Pro."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:451
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:488
 msgid "Choose to generate a new template or edit the current one. Edit mode shows a before/after preview so you can apply changes only when you are happy."
 msgstr ""
 
@@ -2534,7 +2534,7 @@ msgstr ""
 msgid "Collect Feedback"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:408
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:444
 msgid "Collect Feedback, Events & Webinars, Announcements, and Gamification join the goal grids, and Product Recommendation Quiz now has a dedicated icon."
 msgstr ""
 
@@ -3302,7 +3302,7 @@ msgstr ""
 msgid "Custom CSS can use either \"#notifal-onpage-notification-%s\" (ID selector) or \".notifal-onpage-notification-%s\" (class selector). @media queries are supported when inner rules use these prefixes. For security, only scoped selectors are allowed."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:264
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:303
 msgid "Custom CSS requires Notifal Pro."
 msgstr ""
 
@@ -3324,6 +3324,10 @@ msgstr ""
 
 #: app/Modules/OnPageNotification/Resources/Lang/js/timing.php:57
 msgid "Custom JavaScript condition is required"
+msgstr ""
+
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:318
+msgid "Custom JavaScript conditions that use functions, comparisons such as < and >, or a URL in quotes are now saved correctly. If a condition contains code that is not allowed, you see a clear message that names it instead of the condition being cleared without notice."
 msgstr ""
 
 #: app/Modules/Templates/Infrastructure/WordPress/Elementor/Widgets/ActionButtonWidget.php:92
@@ -3351,7 +3355,7 @@ msgstr ""
 msgid "Custom Range"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:244
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:283
 #: app/Modules/OnPageNotification/Presentation/Admin/Views/Edit/partials/timing-settings.php:181
 #: app/Modules/Templates/Infrastructure/WordPress/Elementor/Widgets/ActionButtonWidget.php:94
 msgid "Custom Trigger"
@@ -3375,6 +3379,10 @@ msgstr ""
 
 #: app/Modules/OnPageNotification/Presentation/Admin/Views/components/onpage-ai-prompt-modal.php:143
 msgid "Custom colors"
+msgstr ""
+
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:317
+msgid "Custom conditions save exactly as you write them"
 msgstr ""
 
 #: app/Modules/OnPageNotification/Resources/Lang/js/multi-filters.php:188
@@ -4245,7 +4253,7 @@ msgstr ""
 msgid "Drag HTML source panel"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:465
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:502
 msgid "Drag any Structure row to move or nest it. Insertion lines show before/after placement, and an Inside badge highlights when you are nesting into a container. Press Delete or Backspace to remove the selected element."
 msgstr ""
 
@@ -5122,7 +5130,7 @@ msgstr ""
 msgid "Failed to save note."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:124
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:132
 msgid "Failed to save notification. Please try again."
 msgstr ""
 
@@ -5242,7 +5250,7 @@ msgstr ""
 msgid "Finance / Fintech"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:563
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:600
 msgid "Find text in the HTML Source modal with highlighted matches, automatic scroll to the first result, and previous/next arrows to move between matches when you need to tweak the markup."
 msgstr ""
 
@@ -5506,7 +5514,7 @@ msgstr ""
 msgid "Forms"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:493
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:530
 msgid "Forms rendered dynamically inside Notifal popups now receive WP Armour honeypot fields when WP Armour is installed and active, preventing valid submissions from being rejected as spam."
 msgstr ""
 
@@ -5637,7 +5645,7 @@ msgstr ""
 msgid "Generate Notification with Notifal AI"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:444
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:481
 msgid "Generate OnPage notifications and HTML Builder templates with Notifal AI. Connect your account with email verification, then create drafts from a guided wizard inside WordPress."
 msgstr ""
 
@@ -5988,7 +5996,7 @@ msgstr ""
 msgid "HTML Builder"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:365
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:401
 msgid "HTML Builder AI honors form-removal edits"
 msgstr ""
 
@@ -5996,11 +6004,11 @@ msgstr ""
 msgid "HTML Builder Templates"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:337
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:373
 msgid "HTML Builder shows Noti style edits instantly"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:548
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:585
 msgid "HTML Builder style attribute updates"
 msgstr ""
 
@@ -6008,11 +6016,11 @@ msgstr ""
 msgid "HTML Builder widget"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:457
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:494
 msgid "HTML Builder widgets"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:450
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:487
 msgid "HTML Builder: create or edit with AI"
 msgstr ""
 
@@ -6251,7 +6259,7 @@ msgstr ""
 msgid "Hosted AI is temporarily unavailable. Please try again later."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:443
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:480
 msgid "Hosted Notifal AI generation"
 msgstr ""
 
@@ -6643,7 +6651,7 @@ msgstr ""
 msgid "Import Pre-Created Notifications"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:521
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:558
 msgid "Import Pre-Created now scrolls to the library even while templates are still loading, and builder import buttons in the details popup appear only after the template details are fully ready."
 msgstr ""
 
@@ -6877,6 +6885,10 @@ msgstr ""
 
 #: app/Modules/Templates/Resources/Lang/js/html-builder.php:185
 msgid "Interactive script added"
+msgstr ""
+
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:325
+msgid "Interactive templates can now close their own notification, for example when a visitor already played today, and the popup background is always removed. Noti uses this in the scripts it writes."
 msgstr ""
 
 #: app/Modules/Forms/Presentation/Admin/Views/Edit/partials/tab-basics.php:109
@@ -7925,7 +7937,7 @@ msgstr ""
 msgid "Modified Date"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:407
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:443
 msgid "More AI use cases for OnPage and Setup Wizard"
 msgstr ""
 
@@ -8454,8 +8466,8 @@ msgstr ""
 msgid "No templates found. Please create one first."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:209
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:282
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:210
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:283
 msgid "No update information available for this version."
 msgstr ""
 
@@ -8548,7 +8560,7 @@ msgstr ""
 msgid "Nothing to paste. Copy an element or styles first."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:316
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:352
 msgid "Noti adds interactive scripts for you"
 msgstr ""
 
@@ -8556,7 +8568,7 @@ msgstr ""
 msgid "Noti could not make the interactive script pass the security checks, so it was not added. The template design is on the canvas. Try again, or ask Noti for a version without a script."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:330
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:366
 msgid "Noti double-checks what it builds"
 msgstr ""
 
@@ -8661,7 +8673,7 @@ msgstr ""
 msgid "Notifal Dynamic Date"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:485
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:522
 msgid "Notifal Forms"
 msgstr ""
 
@@ -8722,7 +8734,7 @@ msgstr ""
 msgid "Notifal Templates"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:576
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:613
 msgid "Notifal countdown timers"
 msgstr ""
 
@@ -8831,7 +8843,7 @@ msgstr ""
 msgid "Notification created successfully!"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:143
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:151
 msgid "Notification created successfully."
 msgstr ""
 
@@ -8896,12 +8908,12 @@ msgstr ""
 msgid "Notification title cannot exceed 200 characters."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:183
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:191
 #: app/Modules/OnPageNotification/Resources/Lang/js/save.php:20
 msgid "Notification title is required."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:191
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:199
 #: app/Modules/OnPageNotification/Resources/Lang/js/save.php:18
 #: app/Modules/OnPageNotification/Resources/Lang/js/save.php:21
 msgid "Notification title must be less than 255 characters."
@@ -8915,7 +8927,7 @@ msgstr ""
 msgid "Notification updated successfully!"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:143
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:151
 msgid "Notification updated successfully."
 msgstr ""
 
@@ -8992,7 +9004,7 @@ msgstr ""
 msgid "Okay, {images} images on the board. I'm chewing pixels first for {domain}. Expect a longer cook than text-only. Don't bounce."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:242
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:281
 #: app/Modules/OnPageNotification/Presentation/Admin/Views/Edit/partials/timing-settings.php:169
 msgid "On Exit Intent"
 msgstr ""
@@ -9001,7 +9013,7 @@ msgstr ""
 msgid "On Hold"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:241
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:280
 #: app/Modules/OnPageNotification/Presentation/Admin/Views/Edit/partials/timing-settings.php:163
 msgid "On Scroll"
 msgstr ""
@@ -9047,7 +9059,7 @@ msgstr ""
 msgid "OnPage Notifications"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:394
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:430
 msgid "OnPage and Setup Wizard AI imports now remap portable Form ids from the generation payload before save, so email signup fields remain visible in success preview and on the live draft."
 msgstr ""
 
@@ -9679,7 +9691,7 @@ msgstr ""
 msgid "Placeholder"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:401
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:437
 msgid "Placeholder Form ids that do not exist locally are treated as unbound and reconnected, and duplicate template imports still recreate connected forms instead of keeping stale ids."
 msgstr ""
 
@@ -9981,7 +9993,7 @@ msgstr ""
 msgid "Please tell us a bit more about your business."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:279
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:318
 msgid "Please upgrade to Notifal Pro or remove these features."
 msgstr ""
 
@@ -10288,7 +10300,7 @@ msgstr ""
 msgid "Preview mode"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:324
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:360
 msgid "Preview mode now has a Reset test button for templates with scripts, such as games with a daily play limit. One click clears the saved limit and restarts the preview. Copy code buttons now work in Preview too, just like on your live site."
 msgstr ""
 
@@ -10360,7 +10372,7 @@ msgstr ""
 msgid "Pro Features"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:278
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:317
 msgid "Pro features detected: "
 msgstr ""
 
@@ -10610,11 +10622,11 @@ msgstr ""
 msgid "Read More"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:555
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:592
 msgid "Readable HTML Source modal"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:569
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:606
 msgid "Readable Properties HTML tab"
 msgstr ""
 
@@ -10827,7 +10839,7 @@ msgstr ""
 msgid "Rendering template…"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:464
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:501
 msgid "Reorder Structure with drag and drop"
 msgstr ""
 
@@ -11118,7 +11130,7 @@ msgstr ""
 msgid "SaaS / Software"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:400
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:436
 msgid "Safer Form reconnect for AI templates"
 msgstr ""
 
@@ -11406,7 +11418,7 @@ msgstr ""
 msgid "Search forms..."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:562
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:599
 msgid "Search in HTML Source"
 msgstr ""
 
@@ -11515,7 +11527,7 @@ msgstr ""
 #: app/Infrastructure/WordPress/Admin/Settings/Resources/Lang/js/settings.php:18
 #: app/Modules/Campaign/Application/Services/CampaignService.php:52
 #: app/Modules/Forms/Application/Services/FormService.php:54
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:95
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:97
 #: app/Modules/OnPageNotification/Resources/Lang/js/save.php:24
 #: tests/Unit/Modules/OnPageNotification/GetFilteredTemplatesControllerTest.php:125
 msgid "Security check failed. Please refresh the page and try again."
@@ -11783,7 +11795,7 @@ msgstr ""
 msgid "Setup Wizard skipped."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:436
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:473
 msgid "Setup Wizard with Noti"
 msgstr ""
 
@@ -11881,7 +11893,7 @@ msgstr ""
 msgid "Show Timing"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:246
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:285
 msgid "Show Timing option \"%s\" requires Notifal Pro."
 msgstr ""
 
@@ -12132,11 +12144,11 @@ msgstr ""
 msgid "Smart Targeting"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:471
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:508
 msgid "Smarter Style and Content editing"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:520
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:557
 msgid "Smoother pre-created notifications experience"
 msgstr ""
 
@@ -12493,7 +12505,7 @@ msgstr ""
 msgid "Style and options"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:338
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:374
 msgid "Style changes applied by Noti, such as rounded corners on buttons or cards, now appear on the canvas right away instead of only after you save and refresh."
 msgstr ""
 
@@ -12883,11 +12895,15 @@ msgstr ""
 msgid "Templates are layout-agnostic. Optionally recommend how OnPage Appearance should show this template later (popup, toast, or top bar). You can skip this."
 msgstr ""
 
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:324
+msgid "Templates can close themselves cleanly"
+msgstr ""
+
 #: app/Modules/OnPageNotification/Resources/Lang/js/global.php:22
 msgid "Templates refreshed successfully."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:323
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:359
 msgid "Test interactive templates again and again"
 msgstr ""
 
@@ -13003,7 +13019,7 @@ msgstr ""
 msgid "The AI service returned an unexpected response. Please try again."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:556
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:593
 msgid "The HTML Source popup now opens with indented HTML and formatted CSS in style tags, so you can read and edit the markup like in a code editor instead of one long minified line."
 msgstr ""
 
@@ -13011,7 +13027,7 @@ msgstr ""
 msgid "The PHP ZIP extension is not enabled on your server. This extension is required for importing and exporting pre-created notifications with bundled media files."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:570
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:607
 msgid "The Properties panel HTML tab now shows indented element markup and includes the same search with previous/next navigation, so editing a selected element is easier for non-technical users."
 msgstr ""
 
@@ -13021,6 +13037,14 @@ msgstr ""
 
 #: app/Modules/Ai/Domain/GatewayErrorMapper.php:153
 msgid "The current template HTML is missing or too large for this edit. Open the builder and try again."
+msgstr ""
+
+#: app/Modules/OnPageNotification/Application/Services/Settings/CustomConditionSanitizer.php:195
+msgid "The custom JavaScript condition is too long. Keep it under %d characters."
+msgstr ""
+
+#: app/Modules/OnPageNotification/Application/Services/Settings/CustomConditionSanitizer.php:201
+msgid "The custom JavaScript condition was not saved because it contains %s, which is not allowed for security reasons. Remove it and keep the condition a single expression."
 msgstr ""
 
 #: app/Modules/Forms/Presentation/Admin/Views/Edit/partials/email-template-panel.php:228
@@ -13046,7 +13070,7 @@ msgstr ""
 msgid "The kitchen blinked once. Same order, fresh attempt. I'm back on your {goal} popup for {domain}."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:458
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:495
 msgid "The left panel now has Structure and Widgets tabs. Insert heading, paragraph, image, featured image, button, close button, list, countdown, divider, and spacer with one click or drag them onto the tree (before, inside, or after)."
 msgstr ""
 
@@ -13379,7 +13403,7 @@ msgstr ""
 msgid "Timing Settings"
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:233
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:272
 msgid "Timing feature \"%s\" requires Notifal Pro."
 msgstr ""
 
@@ -14350,7 +14374,7 @@ msgstr ""
 msgid "Visual HTML template editor"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:492
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:529
 msgid "WP Armour compatibility for popup forms"
 msgstr ""
 
@@ -14563,37 +14587,41 @@ msgstr ""
 msgid "What's New %s"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:208
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:228
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:235
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:242
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:249
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:286
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:209
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:229
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:236
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:243
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:250
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:287
 msgid "What's New in %s"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:543
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:580
 msgid "What's New in 2.4.4"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:515
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:552
 msgid "What's New in 2.4.5"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:431
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:468
 msgid "What's New in 3.0.0"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:388
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:424
 msgid "What's New in 3.0.1"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:360
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:396
 msgid "What's New in 3.0.2"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:311
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:347
 msgid "What's New in 3.0.3"
+msgstr ""
+
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:312
+msgid "What's New in 3.0.4"
 msgstr ""
 
 #: app/Infrastructure/WordPress/WhatsNewPopup/Infrastructure/WhatsNewController.php:119
@@ -14605,7 +14633,7 @@ msgstr ""
 msgid "What's your industry?"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:317
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:353
 msgid "When a template needs JavaScript, such as a pick-a-card game or a scratch reveal, Noti now adds the script to the template automatically after it passes automatic security checks. You confirm once in the chat, no copy and paste needed, and you can remove the script or turn this off at any time."
 msgstr ""
 
@@ -14645,11 +14673,11 @@ msgstr ""
 msgid "When timer ends"
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:366
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:402
 msgid "When you ask Noti to remove a form or turn the template into a promote / landing CTA, Noti now decides in any language whether the form should be dropped, so it is no longer regenerated against your request."
 msgstr ""
 
-#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:549
+#: app/Infrastructure/WordPress/WhatsNewPopup/Domain/WhatsNewPopup.php:586
 msgid "When you edit an element in the HTML tab and remove CSS from the style attribute, Update HTML now keeps that change. Styles from class or style-tag rules stay in the stylesheet instead of being copied back as inline styles."
 msgstr ""
 
@@ -14844,7 +14872,7 @@ msgstr ""
 msgid "You can create one notification here. For more, use Create with AI on the notifications list."
 msgstr ""
 
-#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:114
+#: app/Modules/OnPageNotification/Application/Services/Core/NotificationSaveService.php:122
 #: app/Modules/OnPageNotification/Resources/Lang/js/global.php:28
 msgid "You can only have one active notification in the free version. Upgrade to Notifal Pro to activate multiple notifications simultaneously."
 msgstr ""
