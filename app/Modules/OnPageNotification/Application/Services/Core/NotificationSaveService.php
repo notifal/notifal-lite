@@ -17,6 +17,7 @@ use Notifal\Modules\OnPageNotification\Application\Services\Settings\BehaviorSet
 use Notifal\Modules\OnPageNotification\Application\Services\Settings\GeneralSettingsService;
 use Notifal\Modules\OnPageNotification\Application\Services\Settings\TimingSettingsService;
 use Notifal\Modules\OnPageNotification\Application\Services\Settings\ContentSourceService;
+use Notifal\Modules\OnPageNotification\Application\Services\Settings\CustomConditionSanitizer;
 use Notifal\Modules\OnPageNotification\Application\Services\Settings\DisplayRulesDataNormalizer;
 use Notifal\Modules\OnPageNotification\Application\Services\Settings\DisplayRulesService;
 use Notifal\Modules\OnPageNotification\Application\Traits\SettingsServiceTrait;
@@ -32,6 +33,7 @@ if (!defined('ABSPATH')) {
  * sanitization, and error handling. Supports both AJAX and form submissions.
  *
  * @since 2.0.0
+ * @updated 3.0.4 Reject a blocked custom JavaScript condition with a clear message.
  * @author Hossein <hossein@notifal.com>
  * @package Notifal\Modules\OnPageNotification\Application\Services
  */
@@ -104,6 +106,12 @@ class NotificationSaveService
             $proValidation = $this->validateProFeatures($data);
             if (!$proValidation['valid']) {
                 return $this->createErrorResponse($proValidation['message']);
+            }
+
+            // @since 3.0.4 Reject a blocked custom condition with a clear message instead of saving it empty.
+            $conditionValidation = $this->validateCustomCondition($data);
+            if (!$conditionValidation['valid']) {
+                return $this->createErrorResponse($conditionValidation['message']);
             }
 
             // Sanitize and validate all settings
@@ -194,6 +202,37 @@ class NotificationSaveService
 
         // Labels remain optional, empty selections are allowed and cleared on save.
         return ['valid' => true];
+    }
+
+    /**
+     * Validate the custom JavaScript condition when the notification uses it.
+     *
+     * Only an active Custom Condition trigger is validated, so a stale value in
+     * an unused field never blocks saving other changes.
+     *
+     * @since 3.0.4
+     * @param array $data Form data.
+     * @return array{valid: bool, message?: string}
+     */
+    private function validateCustomCondition(array $data): array
+    {
+        // Timing settings arrive as a JSON field.
+        $timingData = $this->parseJsonField($data['timing_settings'] ?? '{}');
+
+        // Read the trigger selection, preferring the JSON payload over top level fields.
+        $showTiming  = (string) ($timingData['show_timing'] ?? ($data['show_timing'] ?? ''));
+        $triggerType = (string) ($timingData['custom_trigger_type'] ?? ($data['custom_trigger_type'] ?? ''));
+        if ('custom' !== $showTiming || 'custom_condition' !== $triggerType) {
+            return ['valid' => true];
+        }
+
+        // Validate the raw condition and turn a blocked rule into an admin message.
+        $sanitizer = notifal_app(CustomConditionSanitizer::class);
+        $rule      = $sanitizer->validate((string) ($timingData['custom_js_condition'] ?? ''));
+
+        return null === $rule
+            ? ['valid' => true]
+            : ['valid' => false, 'message' => $sanitizer->getMessage($rule)];
     }
 
     /**
